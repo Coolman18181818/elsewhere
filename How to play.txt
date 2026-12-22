@@ -1,0 +1,36 @@
+ELSEWHERE - a game of impossible places
+=======================================
+
+HOW TO START
+  Windows:       double-click  Elsewhere.exe
+  Any computer:  double-click  index.html  to play in your web browser
+                 (keep the "js" folder next to it)
+
+  Wait a few seconds while it says "Building the world...", then click Begin.
+  Press F11 for fullscreen, and use headphones if you can.
+
+CONTROLS
+  Mouse ................ look around
+  W / S  or  Up / Down . walk forward / back
+  A / D ................ step left / right
+  Left / Right arrows .. turn
+  Shift ................ hurry
+  Space ................ jump
+  Esc  or  P ........... pause (gives your mouse pointer back,
+                         lets you pick a chapter or restart)
+  F11 .................. fullscreen on / off
+  M .................... sound on / off
+
+HOW TO PLAY
+  Follow the light. If you get stuck, wait: the game will give you a hint.
+  Your progress is saved. Next time, click "Continue" on the title screen.
+  (The .exe and each web browser keep their own progress.)
+
+GOOD TO KNOW
+  - No internet needed. When you are online, the titles use a fancier font.
+  - Needs a graphics card or chip with WebGL 2 (almost every computer from
+    the last ten years has it). Slower computers get a lower resolution
+    automatically.
+
+DOWNLOAD PAGE
+  https://github.com/Coolman18181818/elsewhere
