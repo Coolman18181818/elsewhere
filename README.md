@@ -35,7 +35,7 @@ Click the green **Code** button above, then **Download ZIP**. Unzip it and open 
 | F11 | fullscreen |
 | M | sound on or off |
 
-On a touchscreen, drag on the left half to walk and on the right half to look around. There is a jump button too.
+On a touchscreen, drag on the left half to walk and on the right half to look around. There are buttons to jump and to pause.
 
 Headphones help. If you get stuck, wait a little and the game gives you a hint. Your progress is saved on your computer.
 

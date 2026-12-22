@@ -21,6 +21,10 @@ CONTROLS
   F11 .................. fullscreen on / off
   M .................... sound on / off
 
+ON A PHONE OR TABLET (use the online link below)
+  Drag on the left half of the screen to walk and on the right half to
+  look around. There are buttons to jump and to pause.
+
 HOW TO PLAY
   Follow the light. If you get stuck, wait: the game will give you a hint.
   Your progress is saved. Next time, click "Continue" on the title screen.

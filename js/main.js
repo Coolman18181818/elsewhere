@@ -47,7 +47,7 @@
   // ---------- chapters ----------
   async function startChapter(ch) {
     mode = 'trans';
-    show($('pause'), false); show($('end'), false); show($('say'), false); show($('hint'), false);
+    show($('pause'), false); show($('end'), false); show($('say'), false); show($('hint'), false); show($('touch'), true);
     if (G.fade < 1) await fadeTo(1, .9, [1, .98, .95]);
     show($('status'), true); $('status').textContent = 'Building the next place…';
     if (!(await compiled(ch))) { $('status').textContent = 'This chapter could not be drawn on this device.'; return; }
@@ -122,7 +122,7 @@
     if (gp.cell === 1 && V.len(V.sub(head, eye())) < 1.2) { g.met = true; ending(); }
   }
   async function ending() {
-    mode = 'fin'; Snd.chime(); Snd.swell(); G.flash = 2;
+    mode = 'fin'; show($('touch'), false); Snd.chime(); Snd.swell(); G.flash = 2;
     try { document.exitPointerLock && document.exitPointerLock(); } catch (e) { }
     await fadeTo(1, 1.6, [1, .97, .92]);
     say('It was you.', 3.2, true);
@@ -264,6 +264,9 @@
     const jb = $('jump');
     jb.addEventListener('touchstart', e => { touch.jump = true; e.preventDefault(); }, { passive: false });
     jb.addEventListener('touchend', () => { touch.jump = false; });
+    const pb = $('pauseBtn'); // touchstart, because browsers send no click while the other thumb is still walking
+    pb.addEventListener('touchstart', e => { pause(); e.preventDefault(); }, { passive: false });
+    pb.addEventListener('click', pause);
   }
 
   // ---------- menus ----------

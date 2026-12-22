@@ -47,7 +47,12 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid rgba(244,2
 #end button{background:#1b1610;color:#fff7ea;box-shadow:none}
 #err{position:fixed;inset:0;display:none;align-items:center;justify-content:center;padding:24px;text-align:center;background:#07070c}
 #touch{position:fixed;inset:0;display:none;pointer-events:none}
-#jump{position:fixed;right:22px;bottom:26px;width:64px;height:64px;border-radius:50%;padding:0;background:rgba(255,255,255,.14);color:#fff;box-shadow:none;pointer-events:auto;font-size:13px}
+#jump,#pauseBtn{position:fixed;border-radius:50%;padding:0;background:rgba(255,255,255,.14);color:#fff;box-shadow:none;pointer-events:auto}
+#jump{right:22px;bottom:26px;width:64px;height:64px;font-size:13px}
+#pauseBtn{right:30px;top:22px;width:48px;height:48px}
+#pauseBtn svg{display:block;margin:auto}
+#title:not(.hidden)~#touch,#pause:not(.hidden)~#touch,#end:not(.hidden)~#touch{visibility:hidden}
+@media (pointer:coarse) and (max-width:640px){#hint{padding-top:82px}}
 #stick{position:fixed;width:110px;height:110px;margin:-55px 0 0 -55px;border-radius:50%;border:1px solid rgba(255,255,255,.3);display:none}
 @media (prefers-reduced-motion:reduce){.layer{transition:none}}
 </style>
@@ -88,7 +93,7 @@ button.ghost{background:transparent;color:var(--ink);border:1px solid rgba(244,2
   <button id="again">Begin again</button>
 </div>
 
-<div id="touch"><div id="stick"></div><button id="jump">jump</button></div>
+<div id="touch"><div id="stick"></div><button id="jump">jump</button><button id="pauseBtn" aria-label="Pause"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6.5 4v12M13.5 4v12"/></svg></button></div>
 <div id="err"><div><h2 class="serif" style="font-weight:300;font-size:40px;margin:0 0 10px">This world needs WebGL 2</h2><p style="color:var(--dim)">Try a recent version of Chrome, Edge, Firefox or Safari.</p></div></div>
 
 <script src="js/core.js"></script>
