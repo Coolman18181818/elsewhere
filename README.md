@@ -8,15 +8,19 @@ A door in the desert opens onto another world. A hut is far bigger on the inside
 
 ## Play
 
-### Windows
+### In your browser
+
+**[Play Elsewhere online](https://coolman18181818.github.io/elsewhere/)**, with nothing to download. It works best on a computer with a mouse and keyboard, in Chrome or Edge. Other up-to-date browsers should work too, but they haven't been tested.
+
+### As a Windows program
 
 **[Download Elsewhere.exe](https://github.com/Coolman18181818/elsewhere/releases/latest/download/Elsewhere.exe)** and double-click it. It is one small file (about 1 MB) and there is nothing to install.
 
 The first time, Windows may show a blue box that says "Windows protected your PC". It does that for any new program without a paid signing certificate. Click **More info**, then **Run anyway**. Your browser may also ask whether to keep the file. Choose **Keep**.
 
-### Mac, Linux, or without the .exe
+### Offline on Mac or Linux
 
-Click the green **Code** button above, then **Download ZIP**. Unzip it and open `index.html` in Chrome or Edge. Other up-to-date browsers should work too, but they haven't been tested.
+Click the green **Code** button above, then **Download ZIP**. Unzip it and open `index.html` in your browser.
 
 ## Controls
 
@@ -30,6 +34,8 @@ Click the green **Code** button above, then **Download ZIP**. Unzip it and open 
 | Esc or P | pause, pick a chapter, get your mouse pointer back |
 | F11 | fullscreen |
 | M | sound on or off |
+
+On a touchscreen, drag on the left half to walk and on the right half to look around. There is a jump button too.
 
 Headphones help. If you get stuck, wait a little and the game gives you a hint. Your progress is saved on your computer.
 
